@@ -4,7 +4,7 @@
 
 Official research implementation by **Van Tien Nguyen** and **Panagiotis Markopoulos**, accepted for publication at the **2026 IEEE International Conference on Quantum Computing and Engineering (QCE)**.
 
-[Presentation slides](presentation/VQBR_QCE2026_Slides.pdf) · [Experiment notes](doc/REPRODUCIBILITY.md)
+[Presentation slides](presentation/VQBR_QCE2026_Slides.pdf) ·
 
 VQBR is a hybrid quantum-classical method for maximum a posteriori (MAP) estimation in Bayesian linear regression. It encodes a candidate weight direction in a variational quantum state, eliminates its scalar magnitude analytically, and estimates the objective through row-wise overlaps and Pauli measurements without explicitly forming the Gram matrix.
 
